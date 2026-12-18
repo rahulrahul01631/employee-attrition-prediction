@@ -55,6 +55,7 @@ YearsInCurrentRole	Number of years in the current role
 YearsSinceLastPromotion	Number of years since the last promotion
 YearsWithCurrManager	Number of years working with the current manager
 Data Science Methodology (Step-by-Step)
+
 Data Preprocessing
 • Encode categorical variables (Label / One-Hot Encoding)
 • Scale numerical features
@@ -65,6 +66,7 @@ Feature Engineering
 • Promotion delay indicators
 • Engagement composite score
 • Workload stress flag
+
 Model Development
 • Baseline Models
 ● Logistic Regression (interpretability baseline)
@@ -93,6 +95,7 @@ To ensure HR trust:
 • SHAP value explanations (optional)
 • Individual-level reason codes (e.g., low satisfaction + high overtime)
 Streamlit Web Application Requirements
+
 Dashboard Modules
 • Attrition Risk Dashboard
 ● Overall risk distribution
@@ -105,6 +108,7 @@ Dashboard Modules
 • Explainability Panel
 ● Feature importance
 ● What-if scenario exploration
+
 User Capabilities
 • Department & role filters
 • Risk threshold sliders
@@ -116,5 +120,5 @@ Deliverables and Submission
 Conclusion
 This project transforms HR analytics at Palo Alto Networks from descriptive and diagnostic insights into predictive decision intelligence. By forecasting employee attrition risk and providing explainable insights, the organization can move from reactive retention efforts to proactive, employee-centric workforce management
 
-Author
-P Rahul
+Author-
+P.Rahul
